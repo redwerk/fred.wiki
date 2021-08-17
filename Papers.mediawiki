@@ -18,7 +18,7 @@
 ; [http://grothoff.org/christian/pitchblack.pdf Routing in the Dark: Pitch Black] ([http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.117.1543 линк с описанием этой же атаки на сайте CiteSeer]) : Документ, описывающий некоторые атаки на алгоритм смены местоположения Freenet 0.7.
 ; 2003 [https://web.archive.org/web/20121025205603/https://freenetproject.org/ngrouting.html Алгоритм маршрутизации следующего поколения] : В этой статье описан алгоритм маршрутизации Freenet 'Next Generation'('Следующее поколение'). Это был новый подход, при котором ноды принимали решения о маршрутизации на основе сложного анализа времени, необходимого для маршрутизации предыдущих запросов. Этот алгоритм был многообещающим, но в конечном итоге был отклонен в пользу более простого подхода в Freenet 0.7.
 
-=== Презентации ===
+=== Прeзeнтaции ===
 
 * [http://www.cs.usask.ca/~brr628/papers/Freenet_Architecture.ppt]
 * [http://www.ics.forth.gr/dcs/Activities/Projects/p2p/ploumid-freenet.ppt]
