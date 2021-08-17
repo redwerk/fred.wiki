@@ -2,7 +2,7 @@
 
 ==Функции, без которых мы не можем выпустить релиз==
 ; Исправить установщики
-: Установщик Windows часто ломается, и в настоящее время нам нужна 32-битная Java для оболочки. **Исправлено** но еще полностью не зарелизино
+: Установщик Windows часто ломается, и в настоящее время нам нужна 32-битная Java для оболочки. '''Исправлено''' но еще полностью не зарелизино
 
 ==Функционал, который, вероятно, войдет в релиз==
 
@@ -191,7 +191,7 @@ https://bugs.freenetproject.org/view.php?id=4621
 :Вероятно, это будет после 1.0 - или никогда (учитывая, что защита Javascript - открытый вопрос исследования).
 
 ;Долгосрочные запросы с офлайн-поддержкой
-:Это **вероятно** будет после версии 1.0. Он может быть основан на плагине [https://d6.gnutella2.info/freenet/USK@MYLAnId-ZEyXhDGGbYOa1gOtkZZrFNTXjFl1dibLj9E,Xpu27DoAKKc8b0718E-ZteFrGqCYROe7XBBJI57pB4M,AQACAAE/Shoeshop/2/ shoeshop].
+:Это '''вероятно''' будет после версии 1.0. Он может быть основан на плагине [https://d6.gnutella2.info/freenet/USK@MYLAnId-ZEyXhDGGbYOa1gOtkZZrFNTXjFl1dibLj9E,Xpu27DoAKKc8b0718E-ZteFrGqCYROe7XBBJI57pB4M,AQACAAE/Shoeshop/2/ shoeshop].
 
 
 =Смотрите также=
