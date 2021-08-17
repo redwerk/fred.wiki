@@ -1,4 +1,4 @@
-= Научные статьи =
+= Нayчныe cтaтьи =
 
 Это сборник ссылок на научные статьи о Freenet и связанных с ним теоретических проблемах. Смотрите также раздел посвященный [http://freenetproject.org/papers.html научным статьям] на основном сайте.
 
@@ -8,7 +8,7 @@
 
 == Freenet ==
 
-=== Режим даркнет ===
+=== Peжим дapкнeт ===
 
 ; 2010 (preprint) [http://amphibian.dyndns.org/freenet-paper-2010-preprint.pdf Private Communication Through a Network of Trusted Connections: The Dark Freenet] : This was rejected by peer review, mostly because we haven't fixed the Pitch Black attack.
 ; 2007-05 [http://freenetproject.org/assets/papers/vilhelm_thesis.pdf Переключения в маленьком мире] : Дипломная работа Вильгельма Веренделя, исследования способов оптимизации алгоритма обмена.
@@ -18,27 +18,27 @@
 ; [http://grothoff.org/christian/pitchblack.pdf Routing in the Dark: Pitch Black] ([http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.117.1543 линк с описанием этой же атаки на сайте CiteSeer]) : Документ, описывающий некоторые атаки на алгоритм смены местоположения Freenet 0.7.
 ; 2003 [https://web.archive.org/web/20121025205603/https://freenetproject.org/ngrouting.html Алгоритм маршрутизации следующего поколения] : В этой статье описан алгоритм маршрутизации Freenet 'Next Generation'('Следующее поколение'). Это был новый подход, при котором ноды принимали решения о маршрутизации на основе сложного анализа времени, необходимого для маршрутизации предыдущих запросов. Этот алгоритм был многообещающим, но в конечном итоге был отклонен в пользу более простого подхода в Freenet 0.7.
 
-=== Прeзeнтaции ===
+=== Пpeзeнтaции ===
 
 * [http://www.cs.usask.ca/~brr628/papers/Freenet_Architecture.ppt]
 * [http://www.ics.forth.gr/dcs/Activities/Projects/p2p/ploumid-freenet.ppt]
 * [http://www.cs.bu.edu/groups/aces/OLD/Freenet.ppt]
 * [http://www-net.cs.umass.edu/cs791n/freenet.ppt]
 
-=== Первоисточники ===
+=== Пepвoиcтoчники ===
 
 ; 2002 [https://freenetproject.org/assets/papers/freenet-ieee.pdf Защита свободы информации в Интернете с помощью Freenet] : Статья журнала IEEE Internet Computing, описывающая архитектуру Freenet примерно в 2002 году - вероятно, лучшее введение в теорию Freenet.
 ; 2001 [http://www.cs.uiowa.edu/~ghosh/freenet.pdf Freenet: Freenet: распределенная анонимная система хранения и поиска информации] : Это оригинальная статья Яна Кларка, Оскара Сандберга, Брэндона Уайли и Теодора У. Хонга.
 ; 1999 [http://freenetproject.org/assets/papers/ddisrs.pdf FreeNet White Paper] : Оригинал white paper Яна Кларка, Факультет информатики, Эдинбургский университет, 1999.
 
-== Топология сети ==
+== Toпoлoгия ceти ==
 
-=== Сети малого мира ===
+=== Ceти мaлoгo миpa ===
 
 ; 2005-01 [https://freenetproject.org/assets/papers/lic.pdf Поиск в маленьком мире] : научная работа лицензиата Оскара Сандберга, описывающая простой децентрализованный механизм построения небольших мировых сетей, которая была основанная на оригинальном дизайне Freenet. Вторая часть работы описывает основы новой архитектуры режима darknet.
 ; 2000-08 [http://www.cs.cornell.edu/home/kleinber/nat00.pdf Навигация в маленьком мире, Дж. Клейнберг]
 ; 1999 [http://www.cs.cornell.edu/home/kleinber/swn.pdf Феномен малого мира: алгоритмическая перспектива, Дж. Клейнберг]
 
-== Другие одноранговые вещи ==
+== Дpyгиe oднopaнгoвыe вeщи ==
 
 ; 2007 [http://tools.ietf.org/html/rfc4981 RFC4981]: Литературный обзор p2p сетей с акцентом на надежность. Рассказывает о всех видах p2p сетей, включая различные варианты DHT и  систем поиска по ключевым словам. Freenet (и FASD) подвергаются критике по причине того, что для 1000 нод необходимо 20 прыжков для извлечения среднестатистических данных, но сотни прыжков для нижнего квартиля. Это основано на очень старых опубликованных работах Freenet; современный Freenet, вероятно, будет намного лучше; WE NEED TO GET THE PAPER OUT! Некоторые интересные вещи по распределенному поиску по ключевым словам также объясняют, почему сопоставление физических/IP-адресов с сетевыми расположениями неприемлемы ('Выбор идентификатора близости'). Это может иметь отношение к попыткам назначить местоположения darknet в [[Sneakernet]].
